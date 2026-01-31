@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pro Timestamp Converter</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Unix Timestamp Converter</h1>
+        <p>
+          The current Unix Epoch time is:
+          <span id="live-epoch">1715432400</span>
+        </p>
+      </header>
+
+      <main class="converter-box">
+        <div class="input-group">
+          <form action="">
+            <input
+              type="number"
+              id="timestamp-input"
+              value="0"
+              placeholder="Enter Unix Timestamp (seconds or ms)..."
+            />
+            <button id="convert-btn">Convert to Date</button>
+          </form>
+        </div>
+
+        <div class="divider">Result Analysis</div>
+
+        <div class="result-grid">
+          <div class="result-card">
+            <label>GMT Time</label>
+            <div class="value" id="gmt-output">---</div>
+          </div>
+
+          <div class="result-card highlight">
+            <label>Your Time Zone</label>
+            <div class="value" id="local-output">---</div>
+          </div>
+
+          <div class="result-card">
+            <label>Relative Time</label>
+            <div class="value" id="relative-output">---</div>
+          </div>
+        </div>
+
+        <div class="breakdown-section">
+          <div class="breakdown-item">
+            <span>Year:</span> <strong id="out-year">-</strong>
+          </div>
+          <div class="breakdown-item">
+            <span>Month:</span> <strong id="out-month">-</strong>
+          </div>
+          <div class="breakdown-item">
+            <span>Day:</span> <strong id="out-day">-</strong>
+          </div>
+          <div class="breakdown-item">
+            <span>Time:</span> <strong id="out-time">-</strong>
+          </div>
+        </div>
+      </main>
+
+      <footer>
+        <p>Created for high-performance development | Built with precision</p>
+      </footer>
+    </div>
+  </body>
+</html>
